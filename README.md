@@ -119,7 +119,3 @@ WHERE em.status <> 'Completed';
 NextGen Healthcare Technologies
 Designed by Charles Otieno
 
-📜 License
-
-This project is for academic purposes.
-You are free to reuse and extend it for learning or research.
